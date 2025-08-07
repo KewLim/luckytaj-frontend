@@ -1,0 +1,13 @@
+{
+  "name": "lucky-taj-frontend",
+  "version": "1.0.0",
+  "description": "Frontend landing page for Lucky Taj",
+  "main": "index.html",
+  "scripts": {
+    "serve": "npx http-server . -p 3000",
+    "dev": "npx http-server . -p 3000 -o"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
